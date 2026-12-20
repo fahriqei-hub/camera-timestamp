@@ -50,5 +50,10 @@ Aplikasi kamera berbasis Expo & React Native untuk menempelkan informasi **waktu
    * Kustomisasi stamp: posisi dan gaya `<View style={styles.stampCard}>` dapat disesuaikan (misalnya pojok kiri atas/bawah atau transparansi) sesuai kebutuhan laporan.
 
 ## Tangkapan Layar / Demo
-<img width="740" height="1600" alt="image" src="https://github.com/user-attachments/assets/986610eb-3744-4940-896e-5ebace670537" />
+<img
+  src="https://github.com/user-attachments/assets/986610eb-3744-4940-896e-5ebace670537"
+  alt="Tangkapan layar aplikasi Camera Timestamp, Weather, Location"
+  height="420"
+/>
+
 
